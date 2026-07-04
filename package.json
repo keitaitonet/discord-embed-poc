@@ -1,0 +1,23 @@
+{
+  "name": "discord-embed-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node --env-file=.env dist/index.js"
+  },
+  "engines": {
+    "node": ">= 24",
+    "pnpm": ">= 10"
+  },
+  "dependencies": {
+    "@discordjs/builders": "1.14.1",
+    "discord.js": "^14.26.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@10.33.4"
+}
